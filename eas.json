@@ -14,7 +14,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://fixion-center.onrender.com/v1",
+        "EXPO_PUBLIC_API_URL": "https://api.fixion.dev/v1",
         "EXPO_PUBLIC_APP_ENV": "production",
         "EXPO_PUBLIC_ENABLE_MOCK_DATA": "false"
       }
@@ -24,7 +24,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://fixion-center.onrender.com/v1",
+        "EXPO_PUBLIC_API_URL": "https://api.fixion.dev/v1",
         "EXPO_PUBLIC_APP_ENV": "production",
         "EXPO_PUBLIC_ENABLE_MOCK_DATA": "false"
       }
